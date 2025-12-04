@@ -1,0 +1,8 @@
+# .clangd
+CompileFlags:
+  Add: [-std=c++20]
+Diagnostics:
+  UnusedIncludes: Strict
+  Suppress: ["-Wdeprecated-copy"]
+Index:
+  Background: Build

@@ -1,0 +1,42 @@
+BasedOnStyle: Google
+
+# Tab vs spaces
+UseTab: Never
+IndentWidth: 2
+TabWidth: 2
+
+AccessModifierOffset: -2
+
+# Column limit
+ColumnLimit: 120
+
+# Brace placement
+BreakBeforeBraces: Attach
+AllowShortFunctionsOnASingleLine: Empty
+
+# Spaces
+SpaceBeforeParens: ControlStatements
+SpacesInAngles: false
+
+# Pointer/reference alignment
+PointerAlignment: Right
+DerivePointerAlignment: false
+
+# Includes
+SortIncludes: true
+IncludeBlocks: Regroup
+
+# Alignments
+AlignConsecutiveDeclarations: false
+AlignConsecutiveAssignments:  false
+AlignTrailingComments: false
+
+# Empty lines
+MaxEmptyLinesToKeep: 1
+
+# Keep your own short deviations
+AllowShortIfStatementsOnASingleLine: false
+
+BreakConstructorInitializers: AfterColon
+ConstructorInitializerAllOnOneLineOrOnePerLine: false
+ReflowComments: false
